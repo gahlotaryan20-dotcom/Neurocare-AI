@@ -1,0 +1,411 @@
+/* BASIC RESET */
+body {
+    margin: 0;
+    font-family: Arial;
+    background: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* HEADER */
+.header {
+    background: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+/* LOGO */
+.logo h1 {
+    margin: 0;
+}
+
+.logo p {
+    font-size: 12px;
+    color: black;
+}
+
+/* COLORS */
+.blue {
+    color: #1E90FF;
+}
+
+.green {
+    color: #28A745;
+}
+
+/* NAVIGATION */
+.nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+}
+
+.nav a:hover {
+    color: #1E90FF;
+}
+
+.login {
+    color: #1aced4;
+}
+.explore-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: green;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.explore-btn:hover {
+    background-color: darkgreen;
+}
+/* HERO SECTION */
+.hero {
+    height: 80vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+/* HEADING */
+.hero h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+/* TEXT */
+.hero p {
+    font-size: 18px;
+    color: #444;
+    width: 60%;
+    margin-bottom: 30px;
+}
+
+/* BUTTON */
+.hero button {
+    background-color: green;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background-color: darkgreen;
+}
+
+/* FOOTER */
+.footer {
+    background: transparent;
+    text-align: center;
+    background-color: #cddbf1;
+    padding: 10px;
+    font-size: 12px;
+} 
+/* ===== BODY BACKGROUND ===== */
+body {
+    margin: 0;
+    font-family: Arial;
+    background: url("background.jpg") no-repeat center center/cover;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ===== MAIN CONTENT ===== */
+.main-content {
+    flex: 1;
+    text-align: center;
+    padding: 40px;
+}
+
+/* ===== NAVBAR ===== */
+nav a {
+    margin: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+
+
+/* ===== EXPLORE BUTTON ===== */
+.explore-btn {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.explore-btn button {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+/* ===== SMALL BUTTONS ===== */
+.small-btn {
+    margin-top: 10px;
+    padding: 8px 15px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.explore-btn button:hover {
+    background-color: darkgreen;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: lightblue;
+}
+
+
+/* BENEFITS PAGE */
+.benefits {
+    text-align: center;
+    padding: 40px;
+    flex: 1;
+}
+
+.benefits h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.desc {
+    width: 70%;
+    margin: auto;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+/* GRID LAYOUT */
+.benefit-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    justify-items: center;
+}
+
+/* CARD STYLE */
+.benefit-card {
+    background: #e0e0e0;
+    padding: 30px;
+    width: 250px;
+    border-radius: 20px;
+    border: 2px solid black;
+    text-align: center;
+}
+/* ABOUT PAGE */
+.about {
+    text-align: center;
+    padding: 40px;
+    flex: 1;
+}
+
+/* MAIN TEXT */
+.about-text {
+    line-height: 1.6;
+    color: #2f80ed;
+    font-size: 20px;
+    width: 70%;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+/* MISSION */
+.about h2 {
+    margin-top: 20px;
+}
+
+.mission {
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+/* LEFT SIDE VALUES */
+.values {
+    text-align: left;
+    width: 80%;
+    margin: auto;
+}
+
+.value-box {
+    margin-bottom: 25px;
+}
+
+.value-box h3 {
+    font-weight: bold;
+}
+/* CONTACT PAGE */
+.contact {
+    text-align: center;
+    padding: 40px;
+    flex: 1;
+}
+
+/* FORM BOX */
+.form-box {
+    background: linear-gradient(#d6e6f2, #9ec3d9);
+    width: 50%;
+    margin: auto;
+    padding: 40px;
+    border-radius: 40px;
+    border: 2px solid #4a90e2;
+}
+
+/* INPUT FIELDS */
+form input,
+form textarea {
+    width: 90%;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border: 1px solid black;
+    font-size: 16px;
+}
+
+/* TEXTAREA */
+form textarea {
+    height: 100px;
+    resize: none;
+}
+
+/* BUTTON */
+form button {
+    background-color: #8bc34a;
+    color: black;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #7cb342;
+}
+/* LOGIN PAGE */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+/* LOGIN BOX */
+.login-box {
+    background: #eeeeee;
+    width: 400px;
+    padding: 30px;
+    border: 1px solid #999;
+}
+
+/* INPUTS */
+.login-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #999;
+}
+
+/* BUTTON */
+.login-box button {
+    background-color: #5fa8e3;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background-color: #4a90e2;
+}
+
+/* SIGNUP BUTTON */
+.signup-btn {
+    margin-top: 10px;
+}
+
+/* FORGOT LINK */
+.forgot {
+    display: block;
+    margin-top: 10px;
+    color: blue;
+    text-decoration: underline;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card {
+    width: 280px;
+    padding: 25px;
+    background-color: #b7d7b7;
+    border: 2px solid green;
+    border-radius: 15px;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    transition: 0.3s;
+}
+
+.card:hover {
+    background-color: #9fd49f;
+    transform: scale(1.05);
+}
+#signupBox {
+    background: #f0f0f0;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+/* ===== AI APPLICATION PAGE FIX ===== */
+
+.main-content {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* Better spacing for cards */
+.cards {
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* Improve card look */
+.card {
+    background-color: rgba(183, 215, 183, 0.9);
+}
+
+
+
+

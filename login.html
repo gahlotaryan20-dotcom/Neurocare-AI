@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+
+    <div class="logo">
+        <h1><span class="blue">Neuro</span><span class="green">Care AI</span></h1>
+        <p>ADVANCING AI IN HEALTHCARE</p>
+    </div>
+
+    <div class="nav">
+        <a href="index.html">Home</a>
+        <a href="applications.html">AI Applications</a>
+        <a href="benefits.html">Benefits</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="login">Login/Signup</a>
+    </div>
+
+</div>
+
+<!-- LOGIN SECTION -->
+<div class="login-container">
+
+    <div class="login-box">
+
+        <h3>Sign In</h3>
+        <hr>
+
+        <!-- LOGIN FORM -->
+        <form onsubmit="return loginUser()">
+
+            <input type="text" id="username" placeholder="Enter username"><br><br>
+
+            <input type="password" id="password" placeholder="Enter password"><br><br>
+
+            <button type="submit">SIGN IN</button>
+
+        </form>
+
+        <a href="#" class="forgot">Forgot Password?</a>
+
+        <hr>
+
+        <p>New User</p>
+
+        <!-- SIGNUP BUTTON -->
+        <button type="button" class="signup-btn" onclick="showSignup()">SIGN UP</button>
+
+        <!-- SIGNUP FORM (HIDDEN) -->
+        <div id="signupBox" style="display:none; margin-top:20px;">
+
+            <h3>Create Account</h3>
+
+            <input type="text" id="newUser" placeholder="Create username"><br><br>
+
+            <input type="password" id="newPass" placeholder="Create password"><br><br>
+
+            <button onclick="registerUser()">Register</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <p>Copyright@aryan | Privacy Policy | Terms | Contact | CC AI Learning Hub</p>
+</div>
+
+<!-- JAVASCRIPT -->
+<script>
+
+/* LOGIN FUNCTION */
+function loginUser() {
+
+    var user = document.getElementById("username").value;
+    var pass = document.getElementById("password").value;
+
+    var savedUser = localStorage.getItem("username");
+    var savedPass = localStorage.getItem("password");
+
+    if (user == "" || pass == "") {
+        alert("Please enter username and password!");
+        return false;
+    }
+
+    if (user === savedUser && pass === savedPass) {
+        alert("You have successfully logged in!");
+        window.location.href = "index.html";
+    } else {
+        alert("Invalid username or password!");
+    }
+
+    return false;
+}
+
+/* SHOW SIGNUP FORM */
+function showSignup() {
+    document.getElementById("signupBox").style.display = "block";
+}
+
+/* REGISTER USER */
+function registerUser() {
+
+    var newUser = document.getElementById("newUser").value;
+    var newPass = document.getElementById("newPass").value;
+
+    if (newUser == "" || newPass == "") {
+        alert("Please fill all fields!");
+        return;
+    }
+
+    localStorage.setItem("username", newUser);
+    localStorage.setItem("password", newPass);
+
+    alert("Signup successful! You can now login.");
+
+    document.getElementById("signupBox").style.display = "none";
+}
+
+</script>
+</body>
+</html>
